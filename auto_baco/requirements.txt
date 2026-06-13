@@ -1,0 +1,18 @@
+# Auto BACO Requirements
+
+# Core dependencies
+openai>=1.0.0        # For DeepSeek LLM integration (OpenAI-compatible API)
+requests>=2.31.0     # For REST API calls to external tools
+python-dotenv>=1.0.0 # For .env file support
+
+# Optional (for production database support)
+# psycopg2-binary>=2.9.0
+# sqlalchemy>=2.0.0
+
+# Optional (for enhanced search)
+# elasticsearch>=8.0.0
+
+# Development
+# pytest>=7.0.0
+# black>=23.0.0
+# flake8>=6.0.0

@@ -1,0 +1,42 @@
+# Challenge RAU Workflow
+
+name: challenge_rau
+
+description: |
+  Generate BACO challenge questions for RAU assessments.
+  This workflow analyzes regulations, identifies RAUs, and produces
+  targeted challenge questions for audit preparation.
+
+steps:
+  - task: analyze regulation
+    description: Review regulatory requirements and extract compliance criteria
+    inputs: []
+    outputs:
+      - regulation_analysis
+
+  - task: find RAUs
+    description: Identify and analyze Risk Assessment Units
+    inputs:
+      - regulation_analysis
+    outputs:
+      - rau_analysis
+
+  - task: generate challenge questions
+    description: Create targeted BACO challenge questions
+    inputs:
+      - regulation_analysis
+      - rau_analysis
+    outputs:
+      - challenge_questions
+
+expected_outputs:
+  - Challenge questions with evidence requirements
+  - Priority classifications
+  - Remediation suggestions
+  - Regulatory mappings
+
+use_cases:
+  - SOX 404 compliance assessment preparation
+  - Internal audit readiness
+  - Control effectiveness evaluation
+  - Regulatory gap analysis

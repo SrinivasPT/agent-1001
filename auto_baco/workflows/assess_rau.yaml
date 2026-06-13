@@ -1,0 +1,34 @@
+# Assess RAU Workflow
+
+name: assess_rau
+
+description: |
+  Perform RAU assessment against regulatory requirements.
+  This workflow analyzes regulations and identifies RAUs without
+  generating challenge questions.
+
+steps:
+  - task: analyze regulation
+    description: Review regulatory requirements and extract compliance criteria
+    inputs: []
+    outputs:
+      - regulation_analysis
+
+  - task: find RAUs
+    description: Identify and analyze Risk Assessment Units
+    inputs:
+      - regulation_analysis
+    outputs:
+      - rau_analysis
+
+expected_outputs:
+  - RAU inventory with risk levels
+  - Control gap identification
+  - Compliance status assessment
+  - Regulatory mappings
+
+use_cases:
+  - Initial RAU discovery
+  - Control environment assessment
+  - Risk prioritization
+  - Compliance status reporting

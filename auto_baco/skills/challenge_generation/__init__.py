@@ -1,0 +1,1 @@
+"""Challenge generation skill package."""
